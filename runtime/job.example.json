@@ -1,0 +1,7 @@
+{
+  "name": "demo-project",
+  "workdir": "/tmp/zero-job",
+  "files": { "package.json": "{\"name\":\"demo\",\"scripts\":{\"build\":\"echo build ok\",\"test\":\"echo test ok\"}}" },
+  "steps": ["npm install", "npm run build", "npm test"],
+  "timeout_ms": 180000
+}
